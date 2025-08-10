@@ -1,0 +1,78 @@
+body {
+  background: linear-gradient(135deg, #f0f4ff, #e3eeff);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.blog-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.back-btn {
+  background: transparent;
+  border: none;
+  color: #0077ff;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+.back-btn:hover {
+  color: #005ecc;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+.blog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.blog-form input,
+.blog-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.blog-form input:focus,
+.blog-form textarea:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.4);
+}
+
+.blog-form textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+.submit-btn {
+  background: #0077ff;
+  border: none;
+  padding: 14px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #005ecc;
+}
